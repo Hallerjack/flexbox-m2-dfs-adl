@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Fernando González Díaz">
+    <title>Flexbox | Módulo 2: CSS Avanzado (ADL)</title>
+    
+    <style>
+        /* Ajustes generales */
+        
+        body, menu, * {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        main {
+            display: flex;
+        }
+        
+        /* Menú Lateral */
+
+        menu {
+        background-color: #262626;
+        width: 20%;
+        min-height: 100dvh;
+        }
+
+        menu ul {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        menu li {
+            list-style: none;
+        }
+
+        menu li:hover {
+            background-color: white;
+        }
+
+        menu a {
+            display: block;
+            text-decoration: none;
+            color: white;
+            padding: 1.5em 1em 1.5em 1em;
+        }
+
+        menu a:hover {
+            color: black;
+        }
+
+        /* Sección Principal */
+
+        section {
+            padding: 1.5em;
+        }
+
+    </style>
+</head>
+<body>
+    <main>
+        <!-- Menú lateral-->
+        <menu>
+            <ul>
+                <li>
+                    <a href="#">Inicio</a>
+                </li>
+                <li>
+                    <a href="#">Página 1</a>
+                </li>
+                <li>
+                    <a href="#">Página 2</a>
+                </li>
+            </ul>
+        </menu>
+
+        <!-- Sección principal-->
+        <div>
+            <section id="inicio">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod fugiat harum dolorum? A numquam esse corrupti, eum vero sed minima! Nobis eum magni, suscipit impedit doloribus omnis nostrum amet esse.</p>
+            </section>
+            <section id="p1">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod fugiat harum dolorum? A numquam esse corrupti, eum vero sed minima! Nobis eum magni, suscipit impedit doloribus omnis nostrum amet esse.</p>
+            </section>
+            <section id="p2">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod fugiat harum dolorum? A numquam esse corrupti, eum vero sed minima! Nobis eum magni, suscipit impedit doloribus omnis nostrum amet esse.</p>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
